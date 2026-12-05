@@ -1,32 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="230" viewBox="0 0 1080 230" role="img" aria-labelledby="title desc">
-  <title id="title">Pranay Tej — Applied AI and full-stack engineering</title>
-  <desc id="desc">A dark navy banner with cyan and violet accents. From source data to reviewed actions. A diagram connects input, evidence, review, and action.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title desc">
+  <title id="title">Pranay Tej | Applied AI and full-stack engineering</title>
+  <desc id="desc">From source data to reviewed actions. A workflow connects source, evidence, review, and action.</desc>
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1627"/>
-      <stop offset=".58" stop-color="#0a101e"/>
-      <stop offset="1" stop-color="#15102b"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#67e8f9"/>
-      <stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".8" fill="#cbd5e1" opacity=".12"/>
-    </pattern>
-    <marker id="arrow" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M1 1 7 4 1 7" fill="none" stroke="#6b7e9b" stroke-width="1.2"/>
-    </marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c192a"/><stop offset=".55" stop-color="#0b1220"/><stop offset="1" stop-color="#18132c"/></linearGradient>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1080" y2="0"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#b39aff"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#7c5bd6" stop-opacity=".16"/><stop offset="1" stop-color="#7c5bd6" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect x="1" y="1" width="1078" height="228" rx="24" fill="url(#surface)" stroke="#29354c"/>
-  <rect x="1" y="1" width="1078" height="228" rx="24" fill="url(#grid)"/>
-  <path d="M30 1H1050" stroke="url(#accent)" stroke-width="2" opacity=".85"/>
-  <path d="M690 1V229" stroke="#334155" stroke-opacity=".45"/>
-  <circle cx="44" cy="39" r="4" fill="#67e8f9"/>
-  <text x="59" y="45" font-family="ui-monospace,Consolas,monospace" font-size="15" letter-spacing="2.6" fill="#b9c8dd">APPLIED AI / FULL STACK</text>
-  <text x="40" y="119" font-family="'Segoe UI',Arial,sans-serif" font-size="72" font-weight="750" letter-spacing="-3" fill="#f1f5f9">Pranay Tej</text>
-  <text x="44" y="163" font-family="'Segoe UI',Arial,sans-serif" font-size="24" fill="#c7d2e4">From source data to reviewed actions.</text>
-  <rect x="44" y="184" width="66" height="3" rx="1.5" fill="url(#accent)"/>
-  <text x="44" y="213" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="1.3" fill="#89a0bd">OCR · RETRIEVAL · MCP · HUMAN REVIEW</text>
-<g font-family="ui-monospace,Consolas,monospace" font-size="17"><rect x="747" y="22" width="270" height="36" rx="9" fill="#101d30" stroke="#35516d"/><circle cx="771" cy="40" r="4" fill="#67e8f9"/><text x="791" y="46" fill="#d6e3f5">01  SOURCE</text><path d="M882 61V68" stroke="#6b7e9b" marker-end="url(#arrow)"/><rect x="747" y="72" width="270" height="36" rx="9" fill="#101d30" stroke="#35516d"/><circle cx="771" cy="90" r="4" fill="#67e8f9"/><text x="791" y="96" fill="#d6e3f5">02  EVIDENCE</text><path d="M882 111V118" stroke="#6b7e9b" marker-end="url(#arrow)"/><rect x="747" y="122" width="270" height="36" rx="9" fill="#18172e" stroke="#534276"/><circle cx="771" cy="140" r="4" fill="#a78bfa"/><text x="791" y="146" fill="#d6e3f5">03  REVIEW</text><path d="M882 161V168" stroke="#6b7e9b" marker-end="url(#arrow)"/><rect x="747" y="172" width="270" height="36" rx="9" fill="#18172e" stroke="#534276"/><circle cx="771" cy="190" r="4" fill="#a78bfa"/><text x="791" y="196" fill="#d6e3f5">04  ACTION</text></g>
+  <rect x="1" y="1" width="1078" height="298" rx="24" fill="url(#bg)" stroke="#2b3c54"/>
+  <ellipse cx="928" cy="148" rx="215" ry="148" fill="url(#glow)"/>
+  <path d="M40 1h1000" stroke="url(#accent)" stroke-width="2"/>
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <circle cx="48" cy="47" r="4" fill="#67e8f9"/>
+    <text x="63" y="53" font-size="15" font-weight="600" letter-spacing="2.3" fill="#b8cede">APPLIED AI / FULL-STACK ENGINEERING</text>
+    <text x="42" y="147" font-size="88" font-weight="750" letter-spacing="-3.5" fill="#f5f8ff">Pranay Tej</text>
+    <text x="48" y="196" font-size="27" fill="#c7d5e7">From source data to reviewed actions.</text>
+    <path d="M48 225h54" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+    <text x="48" y="263" font-size="14" letter-spacing="1.9" fill="#94b0cc">DOCUMENT AI &#183; RETRIEVAL &#183; MCP</text>
+  </g>
+  <path d="M670 40v220" stroke="#31405b" stroke-opacity=".65"/>
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <path d="M745 66v168" stroke="#475e7d" stroke-width="1.5"/>
+    <g><rect x="718" y="30" width="314" height="48" rx="10" fill="#102035" stroke="#344e69"/><circle cx="745" cy="54" r="4" fill="#67e8f9"/><text x="765" y="60" font-size="17" font-weight="600" fill="#e0edf8">Source</text><text x="1009" y="59" text-anchor="end" font-size="13" fill="#9db5cc">01</text></g>
+    <g><rect x="718" y="94" width="314" height="48" rx="10" fill="#102035" stroke="#344e69"/><circle cx="745" cy="118" r="4" fill="#67e8f9"/><text x="765" y="124" font-size="17" font-weight="600" fill="#e0edf8">Evidence</text><text x="1009" y="123" text-anchor="end" font-size="13" fill="#9db5cc">02</text></g>
+    <g><rect x="718" y="158" width="314" height="48" rx="10" fill="#1b1932" stroke="#564574"/><circle cx="745" cy="182" r="4" fill="#b39aff"/><text x="765" y="188" font-size="17" font-weight="600" fill="#ede7fc">Review</text><text x="1009" y="187" text-anchor="end" font-size="13" fill="#bdb0d8">03</text></g>
+    <g><rect x="718" y="222" width="314" height="48" rx="10" fill="#1b1932" stroke="#564574"/><circle cx="745" cy="246" r="4" fill="#b39aff"/><text x="765" y="252" font-size="17" font-weight="600" fill="#ede7fc">Action</text><text x="1009" y="251" text-anchor="end" font-size="13" fill="#bdb0d8">04</text></g>
+  </g>
 </svg>

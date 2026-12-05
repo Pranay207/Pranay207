@@ -1,10 +1,13 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Pranay Tej — Applied AI and full-stack engineering. Source, evidence, review, action." width="1080">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+    <img src="assets/header.svg" alt="Pranay Tej. Applied AI and full-stack engineering. From source data to reviewed actions." width="1080">
+  </picture>
 </p>
 
 <p align="center">
   <strong>Lakshmi Pranay Tej Ravulakol</strong><br>
-  Applied AI &amp; full-stack engineering · Hyderabad, India
+  AI Software Developer Intern · Hyderabad, India
 </p>
 
 <p align="center">
@@ -13,76 +16,75 @@
   <a href="mailto:lakshmipranaytej@gmail.com"><img src="assets/email.svg" alt="Email me" width="96"></a>
 </p>
 
-I build local document pipelines, MCP tools, and retrieval workflows with
-**source evidence, persistent state, and explicit review**.
+I build **document intelligence and AI workflow tools** with traceable outputs, recoverable state, and review before action.
 
-<p align="center"><sub>Open to AI software engineering internships, full-stack opportunities, and research collaborations.</sub></p>
+**Open to:** AI engineering internships, full-stack roles, and research collaborations.
 
-## Selected systems
+## Selected work
+
+### 01 · [Truecell](https://github.com/Pranay207/Truecell)
+
+**Document intelligence** · Python / FastAPI / React / Local OCR
+
+Turn PDFs and scans into reviewable spreadsheets, with source evidence beside the extracted data.
 
 <p align="center">
-  <a href="https://github.com/Pranay207/Truecell"><img src="assets/truecell-preview.png" alt="Truecell: extracted data, source evidence, and validation. Generated demonstration data." width="48%"></a>
-  <a href="https://github.com/Pranay207/MobilityRelay"><img src="assets/mobilityrelay-preview.png" alt="MobilityRelay: attributed repair updates and reviewed actions. Fictional demonstration case." width="48%"></a>
+  <a href="https://github.com/Pranay207/Truecell"><img src="assets/truecell-preview.png" alt="Truecell workspace showing a scanned source beside extracted cells, source evidence, and validation warnings. Generated demonstration data." width="780"></a><br>
+  <sub>Truecell workspace · generated demonstration data</sub>
 </p>
-<p align="center"><sub><a href="https://github.com/Pranay207/Truecell">Truecell · Document intelligence</a> &nbsp; / &nbsp; <a href="https://github.com/Pranay207/MobilityRelay">MobilityRelay · Repair coordination</a></sub></p>
 
-### [Truecell](https://github.com/Pranay207/Truecell)
-**Python · FastAPI · React · Local OCR**
+**Engineering:** cell evidence, table reconstruction, explicit corrections, and source-bound checkpoint recovery.
 
-PDFs and scans to reviewable Excel, with cell evidence, table reconstruction,
-explicit corrections, and source-bound checkpoint recovery.
+**Recorded checks:** 23/23 generated development cases; 304 Python and 16 frontend tests.
 
-**Recorded:** 23/23 generated development cases; 304 Python and 16 frontend tests
-passed in the release checks.
+[Engineering deep dive](https://github.com/Pranay207/Truecell/blob/main/ENGINEERING_DEEP_DIVE.md) · [Verification](https://github.com/Pranay207/Truecell/blob/main/reports/BUILD_VERIFICATION.md) · [Interactive demo](https://pranay207.github.io/Truecell/demo/)
 
-[Deep dive](https://github.com/Pranay207/Truecell/blob/main/ENGINEERING_DEEP_DIVE.md) ·
-[Verification](https://github.com/Pranay207/Truecell/blob/main/reports/BUILD_VERIFICATION.md) ·
-[Demo](https://pranay207.github.io/Truecell/demo/)
+### 02 · [MobilityRelay](https://github.com/Pranay207/MobilityRelay)
 
-### [MobilityRelay](https://github.com/Pranay207/MobilityRelay)
-**TypeScript · MCP · SQLite · Ollama**
+**Repair coordination** · TypeScript / MCP / SQLite / Ollama
 
-Wheelchair-repair coordination through six real MCP tools. Attributed reports,
-transactional reply review, and exact-message approvals in an independent Alexa+
-experience simulator. Approved messages use local capture by default.
+An independent Alexa+ experience simulator for wheelchair-repair coordination, with attributed updates and exact-message approvals.
 
-**Recorded:** 231 backend/integration tests and 142 desktop/mobile browser checks
-passed in the documented verification.
+<p align="center">
+  <a href="https://github.com/Pranay207/MobilityRelay"><img src="assets/mobilityrelay-preview.png" alt="MobilityRelay workspace showing a wheelchair repair case, attributed updates, open questions, and the assistant review panel. Fictional demonstration case." width="780"></a><br>
+  <sub>MobilityRelay workspace · fictional demonstration case</sub>
+</p>
 
-[Deep dive](https://github.com/Pranay207/MobilityRelay/blob/main/ENGINEERING_DEEP_DIVE.md) ·
-[Verification](https://github.com/Pranay207/MobilityRelay/blob/main/docs/project-guide.md#4-testing-and-latest-results) ·
-[Video](https://youtu.be/5D_LI0jyQ2o)
+**Engineering:** six real MCP tools, persistent state, and transactional reply review. Approved messages use local capture by default.
 
-<sub>Recorded development checks from October 2026; synthetic fixtures and controlled workflows. The reports document environments, failures, and validation limits.</sub>
+**Recorded checks:** 231 backend/integration tests and 142 desktop/mobile browser checks.
 
-### [Resolvox](https://github.com/Pranay207/Resolvox)
-**Python · Conversational retrieval · Gnani · Ollama / Groq**
+[Engineering deep dive](https://github.com/Pranay207/MobilityRelay/blob/main/ENGINEERING_DEEP_DIVE.md) · [Verification](https://github.com/Pranay207/MobilityRelay/blob/main/docs/project-guide.md#4-testing-and-latest-results) · [Demo video](https://youtu.be/5D_LI0jyQ2o)
 
-Voice and text support with policy sources, verified order access, and confirmed
-ticket handovers. Shared conversation state, hybrid retrieval, and bounded repair.
+<sub>These recorded checks passed in October 2026 using synthetic fixtures and controlled workflows. Linked reports document the environments and validation limits.</sub>
 
-[Deep dive](https://github.com/Pranay207/Resolvox/blob/main/ENGINEERING_DEEP_DIVE.md) ·
-[Evaluation scope](https://github.com/Pranay207/Resolvox/blob/main/VERIFICATION.md)
+### 03 · [Resolvox](https://github.com/Pranay207/Resolvox)
 
-### [ShopAssist](https://github.com/Pranay207/shopassist-llm-cost-optimization)
-**Python · Prompt-prefix caching · Token accounting**
+**Voice & text support** · Python / Gnani / Ollama / Groq
 
-A support-decision pipeline and **simulated LLM billing lab** for static prompt
-prefixes, compact output, deterministic routing, and point-based benchmarks.
+Policy-grounded conversations, verified order access, and confirmed ticket handovers. Shared conversation state, hybrid retrieval, and bounded repair.
 
-[Implementation and benchmark](https://github.com/Pranay207/shopassist-llm-cost-optimization/blob/main/SUBMISSION.md)
+[Engineering deep dive](https://github.com/Pranay207/Resolvox/blob/main/ENGINEERING_DEEP_DIVE.md) · [Evaluation scope](https://github.com/Pranay207/Resolvox/blob/main/VERIFICATION.md)
 
-## How I build
+### 04 · [ShopAssist](https://github.com/Pranay207/shopassist-llm-cost-optimization)
 
-- **Trace the output:** retain sources, original readings, and tool results.
-- **Review the action:** separate proposals, approval, and execution.
-- **Test the boundaries:** cover stale state and recovery; publish the result's scope.
+**LLM cost experiments** · Python / Prompt-prefix caching / Token accounting
 
-**Toolkit:** Python · TypeScript · JavaScript · SQL · React · FastAPI · Express ·
-PostgreSQL · SQLite · Docker · pytest · Playwright
+A support-decision pipeline and **simulated LLM billing lab** for static prompt prefixes, compact output, deterministic routing, and point-based benchmarks.
+
+[Implementation & benchmark](https://github.com/Pranay207/shopassist-llm-cost-optimization/blob/main/SUBMISSION.md)
+
+## Engineering approach
+
+- **Keep the evidence:** retain sources, original readings, and tool results.
+- **Make actions reviewable:** separate proposals, approval, and execution.
+- **Design for recovery:** test stale state and interrupted work; document the limits.
+
+**Languages:** Python · TypeScript · JavaScript · SQL<br>
+**Build & verify:** React · FastAPI · Express · PostgreSQL · SQLite · Docker · pytest · Playwright
 
 <details>
-  <summary><strong>More projects · six explorations</strong></summary>
+  <summary><strong>More projects</strong></summary>
 
 - [EduTrackX AI](https://github.com/Pranay207/EDUTRACKX-AI) — academic portals, Supabase, and Gemini. [Architecture](https://github.com/Pranay207/EDUTRACKX-AI#architecture).
 - [DhvaniVyapar](https://github.com/Pranay207/dhvani-vyapar) — browser voice-ledger prototype. [Deep dive and behavior limits](https://github.com/Pranay207/dhvani-vyapar/blob/main/ENGINEERING_DEEP_DIVE.md).
@@ -94,7 +96,7 @@ PostgreSQL · SQLite · Docker · pytest · Playwright
 </details>
 
 <details>
-  <summary><strong>Background · education and experience</strong></summary>
+  <summary><strong>Background & experience</strong></summary>
 
 - **B.Tech, Computer Science** — KG Reddy College of Engineering and Technology, 2024–2028.
 - **AI Software Developer Intern** — KG Reddy College of Engineering and Technology, July 2026–present.
@@ -105,12 +107,8 @@ PostgreSQL · SQLite · Docker · pytest · Playwright
 
 </details>
 
-## Let's build
+## Let's build something useful
 
-For an opportunity or collaboration, I'm happy to walk through the code,
-the design decisions, and the verification.
+Have an opportunity or a workflow worth improving? I'd be happy to walk through the code, the design decisions, and the verification.
 
-**[Portfolio](https://rlptej.vercel.app/) ·
-[LinkedIn](https://www.linkedin.com/in/ravulakollakshmipranaytej) ·
-[Email](mailto:lakshmipranaytej@gmail.com) ·
-[All repositories](https://github.com/Pranay207?tab=repositories)**
+**[Portfolio](https://rlptej.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ravulakollakshmipranaytej) · [Email](mailto:lakshmipranaytej@gmail.com) · [All repositories](https://github.com/Pranay207?tab=repositories)**

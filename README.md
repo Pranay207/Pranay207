@@ -1,93 +1,77 @@
 <p align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-mobile-light.svg">
     <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
-    <img src="assets/header.svg" alt="Pranay Tej. Applied AI and full-stack engineering. From source data to reviewed actions." width="1080">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header.svg" alt="Pranay Tej. Applied AI and full-stack engineering. Ideas into systems. Evidence into decisions." width="1080">
   </picture>
 </p>
 
 <p align="center">
-  <strong>Lakshmi Pranay Tej Ravulakol</strong><br>
-  AI Software Developer Intern · Hyderabad, India
+  <strong>AI Software Developer Intern · Computer Science, 2028</strong><br>
+  <sub>Hyderabad, India · Open to internships and research collaborations</sub>
 </p>
 
 <p align="center">
-  <a href="https://rlptej.vercel.app/"><img src="assets/portfolio.svg" alt="Explore my portfolio" width="128"></a>
-  <a href="https://www.linkedin.com/in/ravulakollakshmipranaytej"><img src="assets/linkedin.svg" alt="Connect on LinkedIn" width="120"></a>
-  <a href="mailto:lakshmipranaytej@gmail.com"><img src="assets/email.svg" alt="Email me" width="96"></a>
+  <a href="https://rlptej.vercel.app/"><img src="assets/portfolio.svg" alt="Portfolio" width="128"></a>
+  <a href="https://www.linkedin.com/in/ravulakollakshmipranaytej"><img src="assets/linkedin.svg" alt="LinkedIn" width="120"></a>
+  <a href="mailto:lakshmipranaytej@gmail.com"><img src="assets/email.svg" alt="Email" width="96"></a>
 </p>
 
-I build **document intelligence and AI workflow tools** with traceable outputs, recoverable state, and review before action.
-
-**Open to:** AI engineering internships, full-stack roles, and research collaborations.
-
-## Selected work
-
-### 01 · [Truecell](https://github.com/Pranay207/Truecell)
-
-**Document intelligence** · Python / FastAPI / React / Local OCR
-
-Turn PDFs and scans into reviewable spreadsheets, with source evidence beside the extracted data.
+### Selected builds
 
 <p align="center">
-  <a href="https://github.com/Pranay207/Truecell"><img src="assets/truecell-preview.png" alt="Truecell workspace showing a scanned source beside extracted cells, source evidence, and validation warnings. Generated demonstration data." width="780"></a><br>
-  <sub>Truecell workspace · generated demonstration data</sub>
+  <a href="https://github.com/Pranay207/Truecell"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/truecell-light.svg"><img src="assets/cards/truecell-dark.svg" alt="Truecell: document intelligence with source evidence and reviewable spreadsheets." width="400"></picture></a>
+  <a href="https://github.com/Pranay207/MobilityRelay"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/mobilityrelay-light.svg"><img src="assets/cards/mobilityrelay-dark.svg" alt="MobilityRelay: wheelchair-repair coordination through MCP tools and approved actions in an independent Alexa+ simulator." width="400"></picture></a>
+  <a href="https://github.com/Pranay207/Resolvox"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/resolvox-light.svg"><img src="assets/cards/resolvox-dark.svg" alt="Resolvox: source-grounded voice and text support with verified order access." width="400"></picture></a>
+  <a href="https://github.com/Pranay207/shopassist-llm-cost-optimization"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/shopassist-light.svg"><img src="assets/cards/shopassist-dark.svg" alt="ShopAssist: prompt caching, routing, and simulated LLM billing experiments." width="400"></picture></a>
 </p>
 
-**Engineering:** cell evidence, table reconstruction, explicit corrections, and source-bound checkpoint recovery.
+<p align="center"><sub>Select a card to explore the code. Demos and engineering notes are below.</sub></p>
 
-**Recorded checks:** 23/23 generated development cases; 304 Python and 16 frontend tests.
-
-[Engineering deep dive](https://github.com/Pranay207/Truecell/blob/main/ENGINEERING_DEEP_DIVE.md) · [Verification](https://github.com/Pranay207/Truecell/blob/main/reports/BUILD_VERIFICATION.md) · [Interactive demo](https://pranay207.github.io/Truecell/demo/)
-
-### 02 · [MobilityRelay](https://github.com/Pranay207/MobilityRelay)
-
-**Repair coordination** · TypeScript / MCP / SQLite / Ollama
-
-An independent Alexa+ experience simulator for wheelchair-repair coordination, with attributed updates and exact-message approvals.
+### Technologies
 
 <p align="center">
-  <a href="https://github.com/Pranay207/MobilityRelay"><img src="assets/mobilityrelay-preview.png" alt="MobilityRelay workspace showing a wheelchair repair case, attributed updates, open questions, and the assistant review panel. Fictional demonstration case." width="780"></a><br>
-  <sub>MobilityRelay workspace · fictional demonstration case</sub>
+  <img src="assets/icons/python.svg" alt="Python" title="Python" width="40" height="40">
+  <img src="assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="40" height="40">
+  <img src="assets/icons/react.svg" alt="React" title="React" width="40" height="40">
+  <img src="assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="40" height="40">
+  <img src="assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="40" height="40">
+  <img src="assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">
+  <img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="40" height="40">
+  <img src="assets/icons/git.svg" alt="Git" title="Git" width="40" height="40">
 </p>
 
-**Engineering:** six real MCP tools, persistent state, and transactional reply review. Approved messages use local capture by default.
+<details>
+  <summary><strong>Engineering notes, demos & verification</strong></summary>
 
-**Recorded checks:** 231 backend/integration tests and 142 desktop/mobile browser checks.
+- **Truecell:** [Deep dive](https://github.com/Pranay207/Truecell/blob/main/ENGINEERING_DEEP_DIVE.md) · [Interactive demo](https://pranay207.github.io/Truecell/demo/) · [Verification](https://github.com/Pranay207/Truecell/blob/main/reports/BUILD_VERIFICATION.md).
+- **MobilityRelay:** [Deep dive](https://github.com/Pranay207/MobilityRelay/blob/main/ENGINEERING_DEEP_DIVE.md) · [Video](https://youtu.be/5D_LI0jyQ2o) · [Verification](https://github.com/Pranay207/MobilityRelay/blob/main/docs/project-guide.md#4-testing-and-latest-results).
+- **Resolvox:** [Deep dive](https://github.com/Pranay207/Resolvox/blob/main/ENGINEERING_DEEP_DIVE.md) · [Evaluation scope](https://github.com/Pranay207/Resolvox/blob/main/VERIFICATION.md).
+- **ShopAssist:** [Implementation & benchmark](https://github.com/Pranay207/shopassist-llm-cost-optimization/blob/main/SUBMISSION.md).
 
-[Engineering deep dive](https://github.com/Pranay207/MobilityRelay/blob/main/ENGINEERING_DEEP_DIVE.md) · [Verification](https://github.com/Pranay207/MobilityRelay/blob/main/docs/project-guide.md#4-testing-and-latest-results) · [Demo video](https://youtu.be/5D_LI0jyQ2o)
+Truecell's recorded release checks passed 304 Python and 16 frontend tests, plus 23/23 generated development cases. MobilityRelay's documented run passed 231 backend/integration tests and 142 desktop/mobile browser checks. These October 2026 checks used synthetic fixtures and controlled workflows; the reports document their validation limits.
 
-<sub>These recorded checks passed in October 2026 using synthetic fixtures and controlled workflows. Linked reports document the environments and validation limits.</sub>
+</details>
 
-### 03 · [Resolvox](https://github.com/Pranay207/Resolvox)
+<details>
+  <summary><strong>Product screenshots</strong></summary>
 
-**Voice & text support** · Python / Gnani / Ollama / Groq
+**Truecell** · generated demonstration data
 
-Policy-grounded conversations, verified order access, and confirmed ticket handovers. Shared conversation state, hybrid retrieval, and bounded repair.
+<a href="https://github.com/Pranay207/Truecell"><img src="assets/truecell-preview.png" alt="Truecell workspace: original scan, extracted cells, source evidence, and validation warnings. Generated demonstration data." width="780"></a>
 
-[Engineering deep dive](https://github.com/Pranay207/Resolvox/blob/main/ENGINEERING_DEEP_DIVE.md) · [Evaluation scope](https://github.com/Pranay207/Resolvox/blob/main/VERIFICATION.md)
+**MobilityRelay** · fictional demonstration case
 
-### 04 · [ShopAssist](https://github.com/Pranay207/shopassist-llm-cost-optimization)
+<a href="https://github.com/Pranay207/MobilityRelay"><img src="assets/mobilityrelay-preview.png" alt="MobilityRelay workspace: repair updates, attributed evidence, and the assistant review panel. Fictional demonstration case." width="780"></a>
 
-**LLM cost experiments** · Python / Prompt-prefix caching / Token accounting
-
-A support-decision pipeline and **simulated LLM billing lab** for static prompt prefixes, compact output, deterministic routing, and point-based benchmarks.
-
-[Implementation & benchmark](https://github.com/Pranay207/shopassist-llm-cost-optimization/blob/main/SUBMISSION.md)
-
-## Engineering approach
-
-- **Keep the evidence:** retain sources, original readings, and tool results.
-- **Make actions reviewable:** separate proposals, approval, and execution.
-- **Design for recovery:** test stale state and interrupted work; document the limits.
-
-**Languages:** Python · TypeScript · JavaScript · SQL<br>
-**Build & verify:** React · FastAPI · Express · PostgreSQL · SQLite · Docker · pytest · Playwright
+</details>
 
 <details>
   <summary><strong>More projects</strong></summary>
 
 - [EduTrackX AI](https://github.com/Pranay207/EDUTRACKX-AI) — academic portals, Supabase, and Gemini. [Architecture](https://github.com/Pranay207/EDUTRACKX-AI#architecture).
-- [DhvaniVyapar](https://github.com/Pranay207/dhvani-vyapar) — browser voice-ledger prototype. [Deep dive and behavior limits](https://github.com/Pranay207/dhvani-vyapar/blob/main/ENGINEERING_DEEP_DIVE.md).
+- [DhvaniVyapar](https://github.com/Pranay207/dhvani-vyapar) — browser voice-ledger prototype. [Deep dive & behavior limits](https://github.com/Pranay207/dhvani-vyapar/blob/main/ENGINEERING_DEEP_DIVE.md).
 - [ProofPilot AI](https://github.com/Pranay207/ProofPilot-AI) — merchant dispute evidence and review workflows.
 - [DeFang](https://github.com/Pranay207/DeFang) — contract red-flag analysis and policy checks.
 - [RetroScan AI](https://github.com/Pranay207/RetroScan-AI) — road-asset computer vision and dashboards.
@@ -96,9 +80,10 @@ A support-decision pipeline and **simulated LLM billing lab** for static prompt 
 </details>
 
 <details>
-  <summary><strong>Background & experience</strong></summary>
+  <summary><strong>About me</strong></summary>
 
-- **B.Tech, Computer Science** — KG Reddy College of Engineering and Technology, 2024–2028.
+I'm **Lakshmi Pranay Tej Ravulakol**, a Computer Science student at KG Reddy College of Engineering and Technology (2024–2028). I build document intelligence, retrieval, and full-stack workflow tools with source evidence, recoverable state, and explicit review.
+
 - **AI Software Developer Intern** — KG Reddy College of Engineering and Technology, July 2026–present.
 - **Technical Intern** — India Space Lab, February–March 2026.
 - **Research Intern** — Chaitanya Bharathi Institute of Technology, June–August 2025.
@@ -107,8 +92,8 @@ A support-decision pipeline and **simulated LLM billing lab** for static prompt 
 
 </details>
 
-## Let's build something useful
+<p align="center">
+  <a href="mailto:lakshmipranaytej@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/contact-light.svg"><img src="assets/contact-dark.svg" alt="Have a workflow worth improving? Email me about internships or collaboration." width="600"></picture></a>
+</p>
 
-Have an opportunity or a workflow worth improving? I'd be happy to walk through the code, the design decisions, and the verification.
-
-**[Portfolio](https://rlptej.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ravulakollakshmipranaytej) · [Email](mailto:lakshmipranaytej@gmail.com) · [All repositories](https://github.com/Pranay207?tab=repositories)**
+<p align="center"><a href="https://rlptej.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ravulakollakshmipranaytej">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/Pranay207?tab=repositories">All repositories</a></p>
